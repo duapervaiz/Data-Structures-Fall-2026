@@ -18,6 +18,7 @@ Welcome to the official repository for the **Data Structures (CSC-200)** course 
   - **Lab 7:** Queue Data Structures (Simple Array Queue, Circular Queue, Priority Queue)
   - **Lab 8:** Binary Search Trees (Insertion, Deletion, Search, Inorder/Preorder/Postorder Traversals, BST Validation, Inventory Management, Median & Range Count)
   - **Lab 9:** Self-Balancing AVL Trees (LL/RR/LR/RL Rotations, Balance Factor Tracking, Tree Height Analysis, Kth Smallest & Largest Element Search)
+  - **Lab 10:** Graph Data Structures & Traversals (Adjacency List & Matrix Representations, Templated Doubly Linked List Graph, Breadth-First Search (BFS), Depth-First Search (DFS))
 
 - **[Course Assessments/Assignments](./Course%20Assessments/Assignments/)**
   Contains comprehensive course assignments focused on real-world data structure applications:
